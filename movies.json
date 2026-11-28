@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Home Alone",
+    "year": 1990,
+    "rating": 9,
+    "image": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg"
+  },
+  {
+    "name": "How the Grinch Stole Christmas",
+    "year": 2000,
+    "rating": 8,
+    "image": "https://image.tmdb.org/t/p/w500/1WZbbPApEivMZ4jXfMPX5vWQ7Zp.jpg"
+  },
+  {
+    "name": "Elf",
+    "year": 2003,
+    "rating": 9,
+    "image": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg"
+  }
+]
